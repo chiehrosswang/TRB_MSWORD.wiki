@@ -1,1 +1,7 @@
-Welcome to the TRB_MSWORD wiki!
+To update word counts, follow the following steps:
+
+1. Enter the total number of tables in the article:
+![](http://crosswang.org/wp-content/uploads/2017/03/fieldobj-1.png)
+2. Select the entire word count line and press F9:
+![](http://crosswang.org/wp-content/uploads/2017/03/select-1.png)
+
